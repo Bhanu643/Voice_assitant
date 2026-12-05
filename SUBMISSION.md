@@ -4,7 +4,7 @@
 **Candidate Name:** Nagulapati Bhanu Teja
 **Institution & Roll Identifier:** VIT-AP University | 23BCE9927 
 **GitHub Repository Link:** https://github.com/Bhanu643/Voice_assitant
-**Target Commit Hash:** 
+**Target Commit Hash:** bc7af393dbb652734dbdcbd4bb95bc56bbde159d
 
 ---
 
